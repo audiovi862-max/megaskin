@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+  <meta charset="UTF-8">
+  <title>MEGASKING | Cuidado personal y belleza</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<button id="btn-top">↑</button>
+
+<body>
+
+<div class="top-bar">
+  Descuentos por compras mayores a $200.000
+</div>
+
+<header class="header">
+  <div class="logo">MEGASKING</div>
+  <div class="menu-toggle" id="menu-toggle">☰</div>
+  <div class="buscador-container">
+  <input type="text" id="buscador" placeholder="Buscar producto...">
+  <button 
+  id="btn-buscar"
+  aria-label="Buscar producto">
+  🔍
+</button>
+</div>
+  <div class="icons">
+  👤 
+  <div class="carrito-icono">
+    🛍️
+    <span id="contador-carrito">0</span>
+  </div>
+</div>
+
+</header>
+</header>
+
+<div id="carrito-panel" class="carrito-panel">
+  <h2>Tu carrito</h2>
+  <ul id="lista-carrito"></ul>
+  <button id="cerrar-carrito">Cerrar</button>
+ <button 
+  id="finalizar-compra"
+  aria-label="Finalizar compra y enviar pedido por WhatsApp">
+  Finalizar compra
+</button>
+
+</div>
+<div id="overlay" class="overlay"></div>
+
+<nav class="menu" id="menu">
+  <a href="#" id="btn-inicio">Inicio</a>
+  <a href="#" id="btn-marcas">Marcas</a>
+  <a href="#">Cuidado de la piel</a>
+  <a href="#">Cabello</a>
+  <a href="#">Promos</a>
+</nav>
+
+<section id="inicio" class="quienes-somos">
+  <div class="contenido-quienes">
+    <h2>Bienvenida a MEGASKING</h2>
+    <p>
+      MEGASKING es una distribuidora de productos de cuidado personal y belleza
+      pensada para quienes buscan calidad, confianza y asesoría personalizada.
+      Nuestro compromiso es ofrecer productos seleccionados que potencien tu
+      bienestar, con atención directa y pedidos fáciles a través de WhatsApp.
+    </p>
+  </div>
+</section>
+<section class="productos" id="productos">
+
+  <div class="card">
+    <img src="img/angeluz.jpg" alt="Kit Angeluz">
+    <h3>Kit Angeluz</h3>
+    <p class="precio">$85.000</p>
+    <button data-precio="85000">Agregar al carrito</button>
+
+  </div>
+
+  <div class="card">
+    <img src="img/olec.jpg" alt="Kit Óleo Capilar">
+    <h3>Kit Óleo Capilar</h3>
+    <p class="precio">$120.000</p>
+    <button data-precio="120000">Agregar al carrito</button>
+
+  </div>
+
+  <div class="card">
+    <img src="img/kaba.jpg" alt="Kit Kaba">
+    <h3>Kit Kaba</h3>
+    <p class="precio">$95.000</p>
+    <button data-precio="950000">Agregar al carrito</button>
+
+  </div>
+<div class="card">
+  <img src="img/pocion.jpg" alt="Kit La Poción">
+  <h3>Kit La Poción</h3>
+  <p class="precio">$250.000</p>
+  <button data-precio="250000">Agregar al carrito</button>
+
+</div>
+
+<div class="card">
+  <img src="img/recamier.jpg" alt="Recamier">
+  <h3>Recamier</h3>
+  <p class="precio">$70.000</p>
+  <button data-precio="70000">Agregar al carrito</button>
+
+</div>
+
+<div class="card">
+  <img src="img/milagros.jpg" alt="Milagros">
+  <h3>Milagros</h3>
+  <p class="precio">$280.000</p>
+  <button data-precio="280000">Agregar al carrito</button>
+
+</div>
+
+</section>
+<section class="video-seccion">
+  <h2>Lo más nuevo</h2>
+
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/Lg-QvDTcVJs"
+      title="Video MEGASKING"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+<section class="contacto">
+  <h2 class="titulo-seccion">Contáctanos</h2>
+
+  <form id="form-contacto">
+    <input type="text" placeholder="Nombre completo" required>
+    <input type="email" placeholder="Correo electrónico" required>
+    <textarea placeholder="Escribe tu mensaje..." required></textarea>
+    <button type="submit" id="btn-enviar">Enviar</button>
+  </form>
+</section>
+<footer>
+  <p>MEGASKING © 2026 | Todos los derechos reservados</p>
+
+  <div class="redes-sociales">
+    <a href="https://instagram.com/TUUSUARIO" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="https://facebook.com/megaskincol
+    
+    
+    
+    
+    " target="_blank">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://wa.me/573124095867" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+</footer>
+
+
+</footer>
+
+<script src="script.js"></script>
+<div id="accesibilidad-btn" class="accesibilidad-btn">
+  ♿
+</div>
+
+<div id="accesibilidad-panel" class="accesibilidad-panel">
+  <h3>Accesibilidad</h3>
+  <button onclick="toggleContraste()">Alto contraste</button>
+  <button onclick="aumentarTexto()">Aumentar texto</button>
+  <button onclick="restablecerAccesibilidad()">Restablecer</button>
+  <button onclick="leerPagina()">Leer página</button>
+  <button onclick="detenerLectura()">Detener lectura</button>
+</div>
+
+</body>
+
+</html>
+
+
