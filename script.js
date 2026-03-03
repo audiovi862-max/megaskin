@@ -90,7 +90,7 @@ finalizarCompra.addEventListener("click", () => {
   mensaje += "🚚 Dirección:%0A";
   mensaje += "💳 Medio de pago:%0A";
 
-  const numero = "573001112233"; // ⚠️ tu número real aquí
+  const numero = "573124095867"; // ⚠️ tu número real aquí
 
   window.open(`https://wa.me/${numero}?text=${mensaje}`, "_blank");
 
@@ -251,5 +251,6 @@ document.addEventListener("DOMContentLoaded", function() {
     seccionInicio.style.display = "none";
     seccionProductos.style.display = "grid";
   });
+
 
 });
